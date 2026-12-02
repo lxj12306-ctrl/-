@@ -1,0 +1,20 @@
+# 构建输出与运行数据（包含模型、日志和 API Key，绝不能提交）
+dist/
+data/
+models/
+*.log
+
+# 本地工具与缓存
+.vs/
+.vscode/
+.screenshots/
+.trae-html-share-packages/
+host/obj/
+host/bin/
+**/obj/
+**/bin/
+
+# 用户级文件
+*.user
+*.suo
+*.userprefs
